@@ -1,0 +1,29 @@
+// ===== index.html =====
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>To Do List</header>
+
+  <div class="input-area">
+    <input type="text" id="taskInput" placeholder="Tambah tugas...">
+    <button onclick="addTask()">+</button>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <footer>
+    Tap untuk selesai • ⭐ untuk highlight
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
